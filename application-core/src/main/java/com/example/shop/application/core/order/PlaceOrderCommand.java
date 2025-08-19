@@ -1,0 +1,1 @@
+package com.example.shop.application.core.order; import java.math.BigDecimal; public record PlaceOrderCommand(java.util.List<Item> items){ public static record Item(String productId,int quantity, BigDecimal unitPrice){} }

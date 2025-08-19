@@ -1,0 +1,1 @@
+package com.example.shop.application.core.order; import com.example.shop.domain.order.model.*; public interface OrderUseCases{ Order place(PlaceOrderCommand cmd); Order pay(OrderId id); Order cancel(OrderId id); Order addItem(OrderId id, String productId, int qty, java.math.BigDecimal unitPrice); Order removeItem(OrderId id, String productId);} 

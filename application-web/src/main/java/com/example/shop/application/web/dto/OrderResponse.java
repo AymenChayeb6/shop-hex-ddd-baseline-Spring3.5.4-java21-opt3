@@ -1,0 +1,1 @@
+package com.example.shop.application.web.dto; import java.util.*; import java.math.BigDecimal; import java.util.UUID; public class OrderResponse{ public UUID id; public String status; public BigDecimal total; public java.util.List<Line> items; public static class Line{ public String productId; public int quantity; public BigDecimal unitPrice; public BigDecimal lineTotal; } }

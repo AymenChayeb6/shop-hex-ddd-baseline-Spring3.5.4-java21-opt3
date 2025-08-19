@@ -1,0 +1,1 @@
+package com.example.shop.application.core.product; import java.math.BigDecimal; import java.util.UUID; public record UpsertProductCommand(UUID id,String name,BigDecimal price){}

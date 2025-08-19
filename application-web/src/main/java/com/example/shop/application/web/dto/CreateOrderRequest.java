@@ -1,0 +1,1 @@
+package com.example.shop.application.web.dto; import jakarta.validation.*; import jakarta.validation.constraints.*; import java.util.*; import java.math.BigDecimal; public class CreateOrderRequest{ @NotEmpty public java.util.List<Item> items; public static class Item{ @NotBlank public String productId; @Min(1) public int quantity; @NotNull public BigDecimal unitPrice; } }

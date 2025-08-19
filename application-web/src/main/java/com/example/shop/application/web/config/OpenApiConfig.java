@@ -1,0 +1,1 @@
+package com.example.shop.application.web.config; import io.swagger.v3.oas.models.*; import io.swagger.v3.oas.models.info.*; import org.springframework.context.annotation.*; @Configuration public class OpenApiConfig{ @Bean public OpenAPI api(){ return new OpenAPI().info(new Info().title("Shop API").description("DDD + Hexagonal (Option 3)").version("v1")); } }

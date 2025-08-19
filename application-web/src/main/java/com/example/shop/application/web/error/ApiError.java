@@ -1,0 +1,1 @@
+package com.example.shop.application.web.error; import java.time.OffsetDateTime; public class ApiError{ public String error; public String message; public int status; public String path; public OffsetDateTime timestamp=OffsetDateTime.now(); }

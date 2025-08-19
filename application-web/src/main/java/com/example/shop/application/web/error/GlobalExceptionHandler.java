@@ -1,0 +1,7 @@
+package com.example.shop.application.web.error;
+import com.example.shop.domain.order.model.DomainException; import org.springframework.http.*; import org.springframework.web.bind.MethodArgumentNotValidException; import org.springframework.web.bind.annotation.*; import jakarta.servlet.http.HttpServletRequest; import java.util.Optional;
+@ControllerAdvice public class GlobalExceptionHandler {
+  @ExceptionHandler(MethodArgumentNotValidException.class) public ResponseEntity<ApiError> validation(MethodArgumentNotValidException ex, HttpServletRequest req){ ApiError e=new ApiError(); e.status=400; e.error="Bad Request"; e.message=ex.getBindingResult().getFieldErrors().stream().map(f->f.getField()+": "+f.getDefaultMessage()).findFirst().orElse("Invalid"); e.path=req.getRequestURI(); return ResponseEntity.badRequest().body(e); }
+  @ExceptionHandler(DomainException.class) public ResponseEntity<ApiError> domain(DomainException ex, HttpServletRequest req){ ApiError e=new ApiError(); e.status=400; e.error="Domain Error"; e.message=ex.getMessage(); e.path=req.getRequestURI(); return ResponseEntity.badRequest().body(e); }
+  @ExceptionHandler(RuntimeException.class) public ResponseEntity<ApiError> runtime(RuntimeException ex, HttpServletRequest req){ ApiError e=new ApiError(); e.status=500; e.error="Internal Error"; e.message=Optional.ofNullable(ex.getMessage()).orElse("Unexpected"); e.path=req.getRequestURI(); return ResponseEntity.status(500).body(e); }
+}

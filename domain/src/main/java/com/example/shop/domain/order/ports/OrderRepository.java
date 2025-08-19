@@ -1,0 +1,1 @@
+package com.example.shop.domain.order.ports; import com.example.shop.domain.order.model.*; import java.util.*; public interface OrderRepository{ Order save(Order o); Optional<Order> findById(OrderId id);} 

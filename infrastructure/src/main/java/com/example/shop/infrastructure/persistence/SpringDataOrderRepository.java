@@ -1,0 +1,1 @@
+package com.example.shop.infrastructure.persistence; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface SpringDataOrderRepository extends JpaRepository<OrderJpaEntity, java.util.UUID>{ }

@@ -1,0 +1,1 @@
+package com.example.shop.infrastructure.payment; import com.example.shop.domain.order.model.*; import com.example.shop.domain.order.ports.PaymentPort; public class FakePaymentAdapter implements PaymentPort{ public boolean authorize(OrderId id, Money amount){ return true; } }

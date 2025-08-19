@@ -1,0 +1,1 @@
+package com.example.shop.infrastructure; import org.springframework.boot.*; import org.springframework.boot.autoconfigure.*; @SpringBootApplication(scanBasePackages="com.example.shop") public class ShopApplication{ public static void main(String[] args){ SpringApplication.run(ShopApplication.class,args); }}

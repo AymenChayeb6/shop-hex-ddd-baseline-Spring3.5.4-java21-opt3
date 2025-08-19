@@ -1,0 +1,1 @@
+package com.example.shop.application.web.dto; import java.util.UUID; import jakarta.validation.constraints.*; public class CustomerDto{ public UUID id; @NotBlank public String fullName; @Email public String email; }

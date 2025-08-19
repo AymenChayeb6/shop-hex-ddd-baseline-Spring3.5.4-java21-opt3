@@ -1,0 +1,1 @@
+package com.example.shop.domain.order.ports; import com.example.shop.domain.order.model.*; public interface PaymentPort{ boolean authorize(OrderId id, Money amount);} 

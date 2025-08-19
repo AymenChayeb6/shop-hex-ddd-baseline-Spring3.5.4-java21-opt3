@@ -1,0 +1,1 @@
+package com.example.shop.domain.order.model; public enum OrderStatus{ DRAFT, PLACED, PAID, CANCELED }

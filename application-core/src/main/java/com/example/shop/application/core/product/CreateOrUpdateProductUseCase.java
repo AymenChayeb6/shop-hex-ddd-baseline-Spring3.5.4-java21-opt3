@@ -1,0 +1,1 @@
+package com.example.shop.application.core.product; import com.example.shop.domain.product.model.Product; public interface CreateOrUpdateProductUseCase{ Product handle(UpsertProductCommand cmd);} 
